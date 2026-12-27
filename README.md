@@ -1,5 +1,3 @@
-# exp_1_study_of_microwave_components
-
 # Experiment 1 — Study of Microwave Components and Instruments
 
 ---
@@ -16,7 +14,7 @@ Klystron power supply, Gunn power supply, VSWR meter, power meter, slotted secti
 
 ## List of Equipment and Devices to be Studied
 
-| # | Device | # | Device |
+|   | Device |   | Device |
 |---|--------|---|--------|
 | 1 | Klystron power supply | 8 | Crystal detector |
 | 2 | Klystron tube | 9 | VSWR meter |
